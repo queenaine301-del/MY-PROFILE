@@ -1,0 +1,126 @@
+.queen{
+     width: 60%;
+   height: 33px;
+    font-weight: bolder;
+    background-color: sienna;
+    margin: auto;
+    padding-top: 20px;
+    margin-bottom: 10px;
+    /* color: mistyrose;
+    padding-left: 40px;
+    */
+    }
+    .frank{
+        height: 400px;
+        width: 60%;
+        background-color: darkturquoise;
+        margin: auto;
+        margin-bottom: 35px;
+    }
+    .Sauba{
+        height: 400px;
+        width:50% ;
+        background-color: olive;
+        float: left;
+
+    }
+    .Leticia{
+        height: 400px;
+        width: 49%;
+        background-color: orange;
+        float: right;
+    }
+    .bad{
+        height:200px ;
+        width:100%;
+        background-color: purple;
+        margin-bottom: 10PX;
+    }
+    .meet{
+        height: 180px;
+        width: 100%;
+        background-color: violet;
+    }
+    /* .clean{
+        height: 200px;
+        width: 28%;
+    } */
+    
+    .sam{
+        height: 300px;
+        width: 60%;
+        background-color: grey;
+        font-size: 30px;
+        margin: auto;
+        margin-bottom: 35px;
+    }
+    .rean{
+        height:100px ;
+        width: 60%;
+        background-color: mediumturquoise;
+        margin: auto;
+        margin-bottom: 35px;
+    }
+    
+    
+    /* .alright{
+        height: 45px;
+        color: brown;
+        background-color:grey;
+    }
+    .good{
+        height: 45px;
+        color: cyan;
+        background-color: grey;
+    }
+    .clean{
+        height: 45px;
+        color: darkorchid;
+        background-color:grey;
+    }
+
+.frank{
+    background-color: khaki;
+    height:400px; 
+    width: 60%;
+    margin: auto;
+    margin-bottom: 35px;
+}
+.Sauba{
+    background-color: mediumaquamarine;
+    height: 400px;
+    width: 45%;
+    float: left;
+}
+.Leticia{
+    background-color: rebeccapurple;
+    height: 400px;
+    width:54%;
+    float: right;
+}
+.cool{
+    background-color: saddlebrown;
+    width: 100%;
+    height: 250px;
+    margin-bottom: 10px;
+}
+.hot{
+    background-color: seagreen;
+    width: 100%;
+    height: 140px;
+}
+.sam{
+    background-color: peru;
+    height: 300px;
+    width: 60%;
+    margin: auto;
+    margin-bottom: 35px;
+    
+}
+.rean{
+    background: lightseagreen;
+    height: 84px;
+    width: 60%;
+    margin: auto;
+    margin-bottom: 35px;
+} */

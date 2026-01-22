@@ -1,0 +1,68 @@
+.dance{
+    background-color: grey;
+    height: 70px;
+    width: 60%;
+    margin: auto;
+    margin-bottom: 10px;
+    /* text-align: center; */
+}
+.Go{
+    background-color: darkgrey;
+    height: 40px;
+    width: 6%;
+    padding-bottom: 40px;
+    /* font-size: 20px; */
+}
+.Come{
+    background-color: darkgrey;
+    height: 40px;
+    width: 6%;
+    padding-bottom: 40px;
+ }
+.sleep{
+    background-color: darkgrey;
+    height: 40px;
+    width: 6%;
+    padding-bottom: 40px;
+} 
+.sing{
+    background-color: darkgrey;
+    height: 100px;
+    width: 60%;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+.clap{
+    background-color:grey;
+    height:200px ;
+    width: 60%;
+    margin: auto;
+}
+.wash{
+    width: 99%;
+    height: 50px;
+    font-size: 30px;
+    text-align: center;
+}
+.email{
+    margin-bottom: 7px;
+}
+.subject{
+    margin-bottom: 7px;
+}
+.name{
+    margin-bottom: 7px;
+}
+.Submit{
+    background-color: grey;
+    height: 50px;
+    width: 10%;
+    align-content: center;
+}
+.well{
+    background-color: grey;
+    height: 30px;
+    width: 60%;
+    margin: auto;
+} 

@@ -1,0 +1,77 @@
+.king{
+    background-color: chocolate;
+    width: 60%;
+    height: 70px;
+    margin: auto;
+    margin-bottom: 10px;
+    padding-top: 15px;
+}
+.cat{
+    background-color: darkgrey;
+    width: 80px;
+    height: 50px;
+    padding-left: 10px;
+    padding-top: 20px;
+    font-size: 20px;
+    
+}
+.sit{
+    background-color: darkgrey;
+    width: 80px;
+    height:50px ;
+    padding-left:10px ;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.sad{
+    background-color: darkgrey;
+    width: 84px;
+    height: 50px;
+    padding-left: 10px;
+    padding-top: 20px;
+    font-size: 20px;
+
+}
+.queen{
+    background-color: darkseagreen;
+    height: 280px;
+    width: 40%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.princess{
+    background-color: khaki;
+    height:250px;
+    width: 40%;
+    margin: auto;
+    margin-bottom: 15px;
+}
+.prince{
+    background-color: mediumslateblue;
+    height: 200px;
+    width: 40%;
+    margin: auto;
+    margin-bottom: 15px;
+}
+.servant{
+    background-color: olive;
+    width: 60%;
+    height: 70px;
+    margin: auto;
+    text-align: center;
+    font-size: 20px;
+}
+.sirrich{
+    background-color: darkslategray;
+    width: 48%;
+    height: 280px;
+    float: left;
+}
+.sam{
+    background-color: lightcoral;
+    width:50% ;
+    height:280px;
+    float:right;
+    
+}
+    
